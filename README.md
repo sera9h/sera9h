@@ -3,5 +3,5 @@ Hey, I'm seraph .
 A young tech enthusiast & junior developer, I have 2 years of coding experience.
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=c,cpp,swift" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,swift,php,js,mysql" />
 </a>
